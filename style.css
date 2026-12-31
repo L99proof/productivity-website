@@ -1,0 +1,12 @@
+table{
+    border-collapse:collapse;
+    background-color: antiquewhite;
+    border: 2px solid black ;
+}
+th, td {
+    border: 1px solid gray;
+    padding: 2px;
+}
+.dingus{
+    background-color: aqua;
+}
