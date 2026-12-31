@@ -10,3 +10,14 @@ th, td {
 .dingus{
     background-color: aqua;
 }
+.select {
+    display: flex;
+}
+button {
+}
+#goalTime {
+    display: block;
+}
+#overflow {
+    transform: translatex(-163px);
+}

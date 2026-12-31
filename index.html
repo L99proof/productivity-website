@@ -32,7 +32,21 @@
         <h2>woah is this is due today bro.</h2>
         <p>dru</p>
         <button>start a study sesh bro</button>
-        <form>wha</form>
+        <dialog id = startbox>
+            <form>
+               so like this won't show up until the study button is clicked
+               <div id="picker">
+                <label class="select"><input type="radio" name="asignment" value="insert name here" checked><p>insert name here</p></label>
+                </div>
+                <label id="goalTime"><p>whats ur goal hours spent on this?</p><input type="number" name="goal"></label>
+                <button id="startbutton">start</button>
+                <button id="cancelbutton">cancel</button>
+            </form>
+        </dialog>
+        <div id="studyTracker">
+            <progress id="progress" max="100" value="0"></progress>
+            <progress id="overflow" max="100" value="80"></progress>
+        </div>
     <script src="scripts.js"></script>
 </body>
 </html>
